@@ -36,7 +36,7 @@ their properties, and export a ready-to-use `~/.config/conky/conky.conf`.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/gonky.git
+git clone https://github.com/tenochca/gonky.git
 cd gonky
 ```
 
